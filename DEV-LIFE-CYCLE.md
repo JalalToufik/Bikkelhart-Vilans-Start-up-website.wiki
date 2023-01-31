@@ -1,15 +1,21 @@
 ## Analyseren
 
-In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren.
+In de analysefase ben ik gaan inventariseren wat er moet gebeuren om mijn taak uit te voeren.
 
-Bijvoorbeeld: grip krijgen op een taak door het voeren van een gesprek met jouw opdrachtgever, schrijven van een debriefing, inventarisatie van bestaande informatie, interface audit, interface inventory, planning, maken van een todo lijst en bepalen van definitions of done.
-* 
+Om grip te krijgen op de taak, ben ik het gesprek met mijn opdrachtgever die is opgenomen gaan beluisteren, aangezien ik er niet bij kon zijn tijdens de eerste meeting.
+
+Hierna hebben we als groepje een debriefing kunnen maken heb ik een todo lijst kunnen maken om te bepalen wat de definitions of done is.
+
+* Mobile first design
+* Responsive Website voor tablet/desktop
+* Mini interactie
 
 ## Ontwerpen
 
-In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen.
+In de ontwerpfase heeft Bikkelhart al ontwerpbeslissingen voor ons gemaakt doormiddel het verwachte design naar ons toe te sturen en hierdoor wis ik precies wat ik moest gaan bouwen.
 
-Bijvoorbeeld: het maken van idee-schetsen, wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties.
+![image](https://user-images.githubusercontent.com/112856590/215885550-f95e89ef-ea86-4722-a695-7a1a42f4b4e3.png)
+
 
 
 ## Bouwen
@@ -17,6 +23,7 @@ Bijvoorbeeld: het maken van idee-schetsen, wireframes en wireflows tekenen, labe
 In de bouwfase realiseer je de beslissingen uit de ontwerpfase.
 
 Bijvoorbeeld: toepassen van HTML, CSS en JS, werken volgens conventies en best practices, toegankelijke code schrijven en mobile first toepassen.
+
 
 
 ## Integreren 
